@@ -25,3 +25,6 @@ Through this project, I learned the importance of data cleaning and improved my 
 
 **Internship:** DecodeLabs  
 **Project:** 1 – Data Cleaning and Preparation
+## Project Screenshot
+
+![Project 1 Excel Screenshot](Screenshot%202026-12-20%20212139.png)
